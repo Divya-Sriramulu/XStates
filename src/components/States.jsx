@@ -25,7 +25,7 @@ const States = () => {
       return;
     const fetchStates = async () => {
       try{
-        const response = await fetch(`https://crio-location-selector.onrender.com/country=${countryName}/states`);
+        const response = await fetch(`https://crio-location-selector.onrender.com/country=${selectedCountry}/states`);
         const data = await response.json();
         setState(data);
         setSelectedState("");
